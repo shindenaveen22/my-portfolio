@@ -175,7 +175,7 @@ function App() {
             <a href="#projects" onClick={closeMenu}>Projects</a>
             <a href="#education" onClick={closeMenu}>Education</a>
             <a href="#contact" onClick={closeMenu}>Contact</a>
-            <a className="nav-cta" href="/NaveenResumeMCA%20(2).pdf" target="_blank" rel="noreferrer">
+            <a className="nav-cta" href="/Naveen%20Kumar%20Resume22.pdf" target="_blank" rel="noreferrer">
               View résumé <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -203,7 +203,7 @@ function App() {
               <a className="button button-primary" href="#projects">
                 Explore my work <span aria-hidden="true">↘</span>
               </a>
-              <a className="button button-secondary" href="/NaveenResumeMCA%20(2).pdf" target="_blank" rel="noreferrer">
+              <a className="button button-secondary" href="/Naveen%20Kumar%20Resume22.pdf" target="_blank" rel="noreferrer">
                 View résumé <span aria-hidden="true">↗</span>
               </a>
             </div>
