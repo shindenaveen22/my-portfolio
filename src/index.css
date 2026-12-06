@@ -508,6 +508,73 @@ a:focus-visible {
   color: var(--accent);
 }
 
+.tech-ticker {
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.tech-ticker-inner {
+  display: grid;
+  min-height: 82px;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+}
+
+.tech-ticker-label {
+  color: #59647c;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  white-space: nowrap;
+}
+
+.tech-ticker-window {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+
+.tech-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+.tech-ticker-window:hover .tech-ticker-track,
+.tech-ticker-window:focus-within .tech-ticker-track {
+  animation-play-state: paused;
+}
+
+.tech-ticker-list {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 34px;
+  margin: 0;
+  padding: 0 34px 0 0;
+  list-style: none;
+}
+
+.tech-ticker-list li {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #36435e;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.tech-ticker-list li::before {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-warm);
+  content: "";
+}
+
 .section {
   padding-block: 112px;
   border-top: 1px solid var(--line);
@@ -1148,6 +1215,12 @@ a:focus-visible {
   }
 }
 
+@keyframes ticker-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 @media (max-width: 900px) {
   .page-width {
     width: min(100% - 56px, 700px);
@@ -1167,6 +1240,11 @@ a:focus-visible {
 
   .hero-visual {
     width: min(100%, 330px);
+  }
+
+  .tech-ticker-inner {
+    grid-template-columns: 130px minmax(0, 1fr);
+    gap: 16px;
   }
 
   .portrait-note {
@@ -1305,6 +1383,26 @@ a:focus-visible {
     width: min(82%, 350px);
     justify-self: center;
     margin-right: 12px;
+  }
+
+  .tech-ticker-inner {
+    min-height: 72px;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-block: 12px;
+  }
+
+  .tech-ticker-label {
+    font-size: 8px;
+  }
+
+  .tech-ticker-list {
+    gap: 24px;
+    padding-right: 24px;
+  }
+
+  .tech-ticker-list li {
+    font-size: 11px;
   }
 
   .portrait-note {

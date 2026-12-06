@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import profileImage from "./assets/naveen-profile.png";
+import TechTicker from "./components/TechTicker";
 
 const skillGroups = [
   {
@@ -232,6 +233,8 @@ function App() {
             <div className="portrait-index">FRONT-END DEVELOPER <span>·</span> 2026</div>
           </div>
         </section>
+
+        <TechTicker />
 
         <section className="section section-about" id="about">
           <div className="page-width about-grid">
