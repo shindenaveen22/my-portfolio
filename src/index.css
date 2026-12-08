@@ -185,11 +185,13 @@ a:focus-visible {
   border: 1px solid var(--line);
   border-radius: 3px;
   color: var(--ink);
+  transition: color 180ms ease, border-color 180ms ease, background-color 180ms ease;
 }
 
 .nav-links .nav-cta:hover {
   border-color: var(--accent);
   color: var(--accent);
+  background-color: rgba(86, 84, 219, 0.06);
 }
 
 .nav-cta span,
