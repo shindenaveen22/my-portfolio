@@ -196,10 +196,11 @@ function App() {
               <span> building for the web.</span>
             </h1>
             <p className="hero-description">
-              MCA graduate (2026) with a strong foundation in HTML, CSS, JavaScript and React.js. Passionate 
-              about building responsive, user-friendly web applications, creating clean interfaces and 
-              integrating REST APIs. Eager to apply my skills, contribute to real-world projects 
-              and grow as a Frontend Developer.
+              MCA graduate (2026) from SR University with a solid foundation in HTML5, CSS3, JavaScript, and React.js. 
+              Skilled in developing responsive, user-friendly web interfaces and integrating REST APIs. 
+              Experienced in applying frontend development concepts through academic and personal projects. 
+              Eager to contribute technical skills, collaborate with development teams, and build scalable, 
+              high-quality web applications.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">
