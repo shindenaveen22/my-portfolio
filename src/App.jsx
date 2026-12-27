@@ -381,8 +381,10 @@ function App() {
             <p className="eyebrow"><span className="section-index">05</span> LET’S CONNECT</p>
             <h2>Have a role in mind?<br /><span>Let’s talk.</span></h2>
             <p className="contact-copy">
-              Seeking an entry-level Front-End Developer role. I’d be glad to
-              share more about my projects and how I can contribute to your team.
+             I am actively seeking an entry-level Frontend Developer opportunity where I 
+              can apply my skills in React.js, JavaScript, HTML and CSS. I would welcome the 
+              opportunity to discuss my projects, technical abilities and how I 
+              can contribute to your team while growing as a software developer.
             </p>
             <a className="button button-light" href="mailto:naveenkumarsindhe35@gmail.com">
               Email Naveen <span aria-hidden="true">↗</span>
